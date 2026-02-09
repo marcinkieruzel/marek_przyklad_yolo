@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-02-09T14:05:27.482455",
+  "total_images": 5,
+  "processed_images": 5,
+  "total_detections": 9,
+  "class_summary": {
+    "shoes": 4,
+    "plastic": 3,
+    "clothes": 2
+  },
+  "image_results": [
+    {
+      "image_name": "puszka.jpg",
+      "detections": 1,
+      "classes_detected": [
+        "shoes"
+      ],
+      "avg_confidence": 0.4387850761413574
+    },
+    {
+      "image_name": "puszka1.jpg",
+      "detections": 6,
+      "classes_detected": [
+        "shoes",
+        "plastic"
+      ],
+      "avg_confidence": 0.5600926478703817
+    },
+    {
+      "image_name": "xylem-1.jpeg",
+      "detections": 1,
+      "classes_detected": [
+        "clothes"
+      ],
+      "avg_confidence": 0.8781499266624451
+    },
+    {
+      "image_name": "1460x616.jpeg",
+      "detections": 0,
+      "classes_detected": [],
+      "avg_confidence": 0
+    },
+    {
+      "image_name": "garbage-2729608_1280.webp",
+      "detections": 1,
+      "classes_detected": [
+        "clothes"
+      ],
+      "avg_confidence": 0.38241082429885864
+    }
+  ]
+}
